@@ -1,0 +1,8 @@
+.screen-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;;
+  background-color: #5b7cc0;
+}
